@@ -19,9 +19,9 @@
   "private": false,
   "license": "MIT",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "format": "prettier --write \"src/**/*.ts\"",
-    "dev": "ts-node src/index.ts",
+    "dev": "node init && ts-node src/index.ts",
     "watch": "tsc --watch",
     "prepublishOnly": "npm run build",
     "test": "jest",
